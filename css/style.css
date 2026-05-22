@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.left-menu-pannel
+{   
+    border-radius: 16px;                      /* Smooth, modern rounded corners */
+    width: 15%;
+    height: 95vh;
+    background-color: rgb(240, 248, 255);
+    
+    /* Layout positioning */
+    margin-top: 2.5vh;
+    margin-left: 1.5%;
+    
+    /* ✨ THE CARD EFFECT ✨ */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Adds a soft, premium drop shadow */
+    border: 1px solid rgba(0, 0, 0, 0.05);       /* Adds a crisp, subtle outline */
+    
+    /* Inner spacing */
+    padding: 15px;                              /* Pushes content away from the edges */
+    box-sizing: border-box;                      /* Forces padding to stay INSIDE the 15% width */
+
+
+}
+
+
+.left-menu-icon{
+    display: flex;
+    align-items: center;
+    height: 10vh;
+}
+
+.left-menu-icon img{
+    width: 30px;
+    height: 30px;
+
+}
+
+
+
+.left-menu-icon h2{
+    display: inline;
+}
+
